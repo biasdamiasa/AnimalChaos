@@ -18,6 +18,7 @@ public class GameManager : MonoBehaviour
     public int damage;
     public bool healthIsZero = false;
 
+    public Spawner spawner;
 
     private void Awake() 
     {
@@ -38,6 +39,8 @@ public class GameManager : MonoBehaviour
     {
         if (healthIsZero || timerScript.timeIsOver)
         {
+            spawner.StopSpawning();
+            
             if (score > highscore) 
             {
                 highscore = score;

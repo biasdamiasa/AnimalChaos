@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-    public float speed = 5f;
+    public static float speed = 5f;
 
     // public AudioController audioController;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -22,7 +22,9 @@ public class Enemy : MonoBehaviour
             {
                 AudioController.instance.PlayEatSound();                
             }
-            GameManager.instance.UpdateHealth();
+
+            if (GameManager.instance != null) GameManager.instance.UpdateHealth();
+
             Destroy(gameObject);
         }
     }

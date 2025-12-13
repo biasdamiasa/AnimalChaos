@@ -909,6 +909,7 @@ MonoBehaviour:
   healthFill: {fileID: 1053053904}
   damage: 0
   healthIsZero: 0
+  spawner: {fileID: 1731129528}
 --- !u!4 &1107004780
 Transform:
   m_ObjectHideFlags: 0
@@ -1184,9 +1185,15 @@ MonoBehaviour:
   - {fileID: 1154471302620399835, guid: 915dd957ec251ba40988e5df644e4c2b, type: 3}
   - {fileID: 7797464650675487219, guid: 502f179af49b7af428bd6189a269ccbf, type: 3}
   - {fileID: 632548996824858506, guid: a9a2b5e9b44841546b6f69af996cfe82, type: 3}
-  spawnInterval: 1.5
-  xSpawnLimit: 7.5
-  isSpawning: 1
+  spawnRangeX: 7.5
+  spawnPosZ: 20
+  spawnPosY: 6
+  minInterval: 2
+  maxInterval: 4
+  difficultyStepTime: 5
+  reductionValue: 0.2
+  hardLimit: 0.6
+  enemySpeedMultiplier: 0.5
 --- !u!4 &1731129529
 Transform:
   m_ObjectHideFlags: 0
